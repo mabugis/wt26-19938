@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <title>Stanje resursa</title>
+  <link rel="stylesheet" type="text/css" href="stil.css">
+</head>
+<body>
+  <h1>Stanje resursa</h1>
+
+  <button type="button" id="osvjezi">Osvježi podatke</button>
+
+  <div id="resursi">
+    <!-- svaki resurs ima svoj prostor; skripta mijenja samo elemente unutar odgovarajuceg div-a -->
+    <div class="resurs" id="citaonica">
+      <h2 class="naziv">Čitaonica</h2>
+      <p>Slobodnih mjesta: <span class="vrijednost">–</span></p>
+      <p class="status">Podaci još nisu učitani.</p>
+    </div>
+
+    <div class="resurs" id="laboratorija">
+      <h2 class="naziv">Računarska laboratorija</h2>
+      <p>Slobodnih mjesta: <span class="vrijednost">–</span></p>
+      <p class="status">Podaci još nisu učitani.</p>
+    </div>
+  </div>
+
+  <script src="skripta.js"></script>
+</body>
+</html>

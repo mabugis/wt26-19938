@@ -1,0 +1,50 @@
+body {
+  font-family: sans-serif;
+}
+
+#resursi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.resurs {
+  width: 260px;
+  padding: 10px;
+  border: 2px solid #999999;
+}
+
+.resurs h2 {
+  margin-top: 0;
+  font-size: 1.2em;
+}
+
+.resurs .vrijednost {
+  font-size: 1.4em;
+  font-weight: bold;
+}
+
+.resurs.ucitavanje {
+  border-color: #E0A800;
+}
+
+.resurs.ucitavanje .status {
+  color: #8A6D00;
+}
+
+.resurs.uspjeh {
+  border-color: darkgreen;
+}
+
+.resurs.uspjeh .status {
+  color: darkgreen;
+}
+
+.resurs.greska {
+  border-color: darkred;
+}
+
+.resurs.greska .status {
+  color: darkred;
+}

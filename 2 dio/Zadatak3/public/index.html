@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <title>Pretraga kataloga</title>
+  <link rel="stylesheet" type="text/css" href="stil.css">
+</head>
+<body>
+  <h1>Pretraga kataloga</h1>
+
+  <!-- forma se ne salje klasicno; skripta presrece submit (klik na dugme ili Enter) i salje AJAX zahtjev -->
+  <form id="pretraga">
+    <label for="naziv">Naziv:</label>
+    <input type="text" id="naziv" name="naziv" placeholder="dio naziva">
+
+    <label for="kategorija">Kategorija:</label>
+    <select id="kategorija" name="kategorija">
+      <option value="Sve">Sve</option>
+      <option value="Voće">Voće</option>
+      <option value="Povrće">Povrće</option>
+      <option value="Mliječni proizvodi">Mliječni proizvodi</option>
+      <option value="Slatkiši">Slatkiši</option>
+    </select>
+
+    <button type="submit" id="trazi">Traži</button>
+  </form>
+
+  <p id="poruka"></p>
+
+  <table id="rezultati" hidden>
+    <thead>
+      <tr><th>Naziv</th><th>Kategorija</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="skripta.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+body {
+  font-family: "Times New Roman", serif;
+}
+
+#okvir {
+  max-width: 560px;
+  border: 1px solid black;
+}
+
+#meni {
+  padding: 8px;
+  border-bottom: 1px solid black;
+}
+
+#meni a {
+  margin-right: 10px;
+  color: blue;
+}
+
+#meni a.aktivna {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+#sadrzaj {
+  padding: 8px;
+  text-align: justify;
+}
+
+#sadrzaj .greska {
+  color: darkred;
+}
+
+#sadrzaj p {
+  margin: 0;
+}

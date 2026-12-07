@@ -1,0 +1,34 @@
+body {
+  font-family: sans-serif;
+}
+
+#pretraga {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+#poruka.ucitavanje {
+  color: #8A6D00;
+}
+
+#poruka.greska {
+  color: darkred;
+}
+
+#rezultati {
+  border-collapse: collapse;
+  min-width: 320px;
+}
+
+#rezultati th,
+#rezultati td {
+  padding: 6px 10px;
+  border: 1px solid #999999;
+  text-align: left;
+}
+
+#rezultati th {
+  background-color: #E2F0D9;
+}

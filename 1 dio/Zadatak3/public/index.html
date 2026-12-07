@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <title>Procjena aktivnosti</title>
+</head>
+<body>
+  <h1>Procjena aktivnosti</h1>
+
+  <!-- obicna HTML forma salje podatke u application/x-www-form-urlencoded formatu -->
+  <form action="/procjena" method="POST">
+    <p>
+      <label for="naziv">Naziv aktivnosti:</label>
+      <input type="text" id="naziv" name="naziv">
+    </p>
+    <p>
+      <label for="trajanje">Trajanje (minuta):</label>
+      <input type="text" id="trajanje" name="trajanje">
+    </p>
+    <p>
+      <input type="submit" value="Procijeni">
+    </p>
+  </form>
+
+  <p>Aktivnost kraća od 60 minuta je kratka, a ostale su duge.</p>
+</body>
+</html>
